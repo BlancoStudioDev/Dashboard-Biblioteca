@@ -1,25 +1,95 @@
-curl 'https://prenotabiblio.sba.unimi.it/portalePlanningAPI/api/reservations/last/2' \
-  --compressed \
-  -X POST \
-  -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0' \
+Dashboard-Biblioteca main  ? ❯ curl -i -v -X POST 'https://prenotabiblio.sba.unimi.it/portalePlanningAPI/api/entry/store' \
   -H 'Accept: application/json, text/plain, */*' \
-  -H 'Accept-Language: en-US,en;q=0.5' \
-  -H 'Accept-Encoding: gzip, deflate, br, zstd' \
+  -H 'Accept-Language: en-US,en;q=0.9' \
+  -H 'Content-Type: application/json;charset=utf-8' \
   -H 'X-APP-LOCALE: it' \
   -H 'X-CLIENTE: 2' \
-  -H 'Content-Type: application/json;charset=utf-8' \
   -H 'Origin: https://prenotabiblio.sba.unimi.it' \
-  -H 'Sec-GPC: 1' \
-  -H 'Connection: keep-alive' \
-  -H 'Referer: https://prenotabiblio.sba.unimi.it/portalePlanning/biblio' \
-  -H 'Cookie: _ga_TC119CTN95=GS2.1.s1768485169$o23$g1$t1768485321$j36$l0$h0; _ga=GA1.1.502874582.1764591643; _ga_1C5ZYE8TEG=GS2.1.s1768403445$o11$g1$t1768403451$j54$l0$h0; _ga_LRZZRZDCJR=GS2.1.s1768470851$o3$g0$t1768470851$j60$l0$h0; _ga_QZNB8KD4YZ=GS2.1.s1765891974$o1$g1$t1765892020$j14$l0$h0; OptanonConsent=isGpcEnabled=0&datestamp=Thu+Jan+29+2026+09%3A04%3A16+GMT%2B0100+(Central+European+Standard+Time)&version=202503.2.0&browserGpcFlag=1&isIABGlobal=false&hosts=&consentId=faa0d2af-5b72-46de-bc74-c436d07f05ee&interactionCount=1&isAnonUser=1&landingPath=https%3A%2F%2Fsba.unimi.it%2Fit%2Fservizi%2Fprenotazione-posti-biblioteca&groups=C0002%3A0%2CC0001%3A1%2CC0003%3A0; arielauth=raCQpUo3q+0AdMp+iLc81KNKj2+S6i1kYNRP4JOCtrEI/EVLIwE16TKcueEFLEZ+dtecBbx36HgtRl4YezwoWSQNZFXx+zhB2m9f9oSO1t4=; locale=; PHPSESSID=ocereuqgu1gl4dcbrb6sq3662q; CASTGC=TGT-24734-yLdFnwAEiK3SpN2DDJfkXLGmcyikIqulsXYMYqZnKgSrmjBXwU-prod-02; user=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJtYXRyaWNvbGEiOiI0ODUzOEEiLCJuYW1lIjoiVE9NTUFTTyBHSU9SR0lPIiwic3VybmFtZSI6IkJJQU5DTyIsImNvZ25vbWVfbm9tZSI6IkJpYW5jbyBUb21tYXNvIGdpb3JnaW8iLCJjb2RpY2VfZmlzY2FsZSI6IkJOQ1RNUzA1RTIwRjIwNUsiLCJlbWFpbCI6InRvbW1hc29naW9yZ2lvLmJpYW5jb0BzdHVkZW50aS51bmltaS5pdCIsInBob25lIjpudWxsLCJwcm92aWRlciI6IkNBUyIsInVzZXJfdHlwZSI6IlMifQ.SalZotvTAafI1uQxG4n53nmSza6yFw12Xxr-Vuysulk' \
-  -H 'Sec-Fetch-Dest: empty' \
-  -H 'Sec-Fetch-Mode: cors' \
-  -H 'Sec-Fetch-Site: same-origin' \
-  -H 'Pragma: no-cache' \
-  -H 'Cache-Control: no-cache' \
-  -H 'TE: trailers' \
-  --data-raw '{"user":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJtYXRyaWNvbGEiOiI0ODUzOEEiLCJuYW1lIjoiVE9NTUFTTyBHSU9SR0lPIiwic3VybmFtZSI6IkJJQU5DTyIsImNvZ25vbWVfbm9tZSI6IkJpYW5jbyBUb21tYXNvIGdpb3JnaW8iLCJjb2RpY2VfZmlzY2FsZSI6IkJOQ1RNUzA1RTIwRjIwNUsiLCJlbWFpbCI6InRvbW1hc29naW9yZ2lvLmJpYW5jb0BzdHVkZW50aS51bmltaS5pdCIsInBob25lIjpudWxsLCJwcm92aWRlciI6IkNBUyIsInVzZXJfdHlwZSI6IlMifQ.SalZotvTAafI1uQxG4n53nmSza6yFw12Xxr-Vuysulk"}'
+  -H 'Referer: https://prenotabiblio.sba.unimi.it/portalePlanning/biblio/prenota/Riepilogo' \
+  -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0' \
+  -H 'Cookie: _ga_TC119CTN95=...; PHPSESSID=...; CASTGC=...; user=...' \
+  --data-binary @payload.json
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host prenotabiblio.sba.unimi.it:443 was resolved.
+* IPv6: (none)
+* IPv4: 63.176.71.251, 52.58.111.191, 18.195.190.30
+*   Trying 63.176.71.251:443...
+* ALPN: curl offers h2,http/1.1
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: none
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+* TLSv1.2 (IN), TLS handshake, Certificate (11):
+* TLSv1.2 (IN), TLS handshake, Server key exchange (12):
+* TLSv1.2 (IN), TLS handshake, Server finished (14):
+* TLSv1.2 (OUT), TLS handshake, Client key exchange (16):
+* TLSv1.2 (OUT), TLS change cipher, Change cipher spec (1):
+* TLSv1.2 (OUT), TLS handshake, Finished (20):
+* TLSv1.2 (IN), TLS handshake, Finished (20):
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES128-GCM-SHA256 / secp256r1 / rsaEncryption
+* ALPN: server accepted h2
+* Server certificate:
+*  subject: C=IT; ST=Milano; O=Università degli Studi di Milano; CN=orari.unimi.it
+*  start date: Dec 12 00:00:00 2025 GMT
+*  expire date: Dec 12 23:59:59 2026 GMT
+*  subjectAltName: host "prenotabiblio.sba.unimi.it" matched cert's "prenotabiblio.sba.unimi.it"
+*  issuer: C=GB; O=Sectigo Limited; CN=Sectigo Public Server Authentication CA OV R36
+*  SSL certificate verify ok.
+*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption
+*   Certificate level 1: Public key type RSA (3072/128 Bits/secBits), signed using sha384WithRSAEncryption
+*   Certificate level 2: Public key type RSA (4096/152 Bits/secBits), signed using sha384WithRSAEncryption
+* Established connection to prenotabiblio.sba.unimi.it (63.176.71.251 port 443) from 192.168.0.176 port 34634
+* using HTTP/2
+* [HTTP/2] [1] OPENED stream for https://prenotabiblio.sba.unimi.it/portalePlanningAPI/api/entry/store
+* [HTTP/2] [1] [:method: POST]
+* [HTTP/2] [1] [:scheme: https]
+* [HTTP/2] [1] [:authority: prenotabiblio.sba.unimi.it]
+* [HTTP/2] [1] [:path: /portalePlanningAPI/api/entry/store]
+* [HTTP/2] [1] [accept: application/json, text/plain, */*]
+* [HTTP/2] [1] [accept-language: en-US,en;q=0.9]
+* [HTTP/2] [1] [content-type: application/json;charset=utf-8]
+* [HTTP/2] [1] [x-app-locale: it]
+* [HTTP/2] [1] [x-cliente: 2]
+* [HTTP/2] [1] [origin: https://prenotabiblio.sba.unimi.it]
+* [HTTP/2] [1] [referer: https://prenotabiblio.sba.unimi.it/portalePlanning/biblio/prenota/Riepilogo]
+* [HTTP/2] [1] [user-agent: Mozilla/5.0 (X11; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0]
+* [HTTP/2] [1] [cookie: _ga_TC119CTN95=...; PHPSESSID=...; CASTGC=...; user=...]
+* [HTTP/2] [1] [content-length: 2114]
+> POST /portalePlanningAPI/api/entry/store HTTP/2
+> Host: prenotabiblio.sba.unimi.it
+> Accept: application/json, text/plain, */*
+> Accept-Language: en-US,en;q=0.9
+> Content-Type: application/json;charset=utf-8
+> X-APP-LOCALE: it
+> X-CLIENTE: 2
+> Origin: https://prenotabiblio.sba.unimi.it
+> Referer: https://prenotabiblio.sba.unimi.it/portalePlanning/biblio/prenota/Riepilogo
+> User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0
+> Cookie: _ga_TC119CTN95=...; PHPSESSID=...; CASTGC=...; user=...
+> Content-Length: 2114
+>
+* upload completely sent off: 2114 bytes
+< HTTP/2 500
+HTTP/2 500
+< date: Fri, 30 Jan 2026 11:30:15 GMT
+date: Fri, 30 Jan 2026 11:30:15 GMT
+< content-type: application/json
+content-type: application/json
+< server: Apache/2.4.53 (codeit) OpenSSL/1.1.1o+quic
+server: Apache/2.4.53 (codeit) OpenSSL/1.1.1o+quic
+< x-powered-by: PHP/7.4.29
+x-powered-by: PHP/7.4.29
+< cache-control: no-cache, private
+cache-control: no-cache, private
+< access-control-allow-origin: https://prenotabiblio.sba.unimi.it
+access-control-allow-origin: https://prenotabiblio.sba.unimi.it
+< vary: Origin
+vary: Origin
+< access-control-allow-credentials: true
+access-control-allow-credentials: true
+<
 
-
-  response: {"entry":{"day_time":"2026-01-29","start_time":1769673600,"end_time":1769706000,"servizio":"BICF- 1\u00b0 Piano, Last Minute\/1\u00b0 floor, last minute","servizio_id":50,"from_time":"09:00:00","risorsa":{"resource_code":"BICF_P1_LM_040","resource_name":"Posto P1 LM 040","area":{"address":"","area_code":"Biblioteca_BICF","area_name":"Biblioteca BICF","id":25,"area_image":"https:\/\/www.repstatic.it\/content\/nazionale\/img\/2022\/01\/20\/095850762-17ca3e59-a31d-4423-8c3c-66df71ce0977.jpg?webp"}}},"repeat_id":4111484,"public_fields":{"codice_fiscale":"BNCTMS05E20F205K","cognome_nome":"Tommaso Bianco","email":"tommasogiorgio.bianco@studenti.unimi.it"},"public_primary":"BNCTMS05E20F205K","email":"tommasogiorgio.bianco@studenti.unimi.it","user_name":"Tommaso Bianco","codice":"9285AD","stato":"CONFERMATA"}
+{
+    "message": "Server Error"
+* Connection #0 to host prenotabiblio.sba.unimi.it:443 left intact
+}

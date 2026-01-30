@@ -4,8 +4,8 @@ import base64
 from datetime import datetime, timedelta
 
 # --- CONFIGURAZIONE ---
-TOKEN = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJtYXRyaWNvbGEiOiI0ODUzOEEiLCJuYW1lIjoiVE9NTUFTTyBHSU9SR0lPIiwic3VybmFtZSI6IkJJQU5DTyIsImNvZ25vbWVfbm9tZSI6IkJpYW5jbyBUb21tYXNvIGdpb3JnaW8iLCJjb2RpY2VfZmlzY2FsZSI6IkJOQ1RNUzA1RTIwRjIwNUsiLCJlbWFpbCI6InRvbW1hc29naW9yZ2lvLmJpYW5jbyBzdHVkZW50aS51bmltaS5pdCIsInBob25lIjpudWxsLCJwcm92aWRlciI6IkNBUyIsInVzZXJfdHlwZSI6IlMifQ.SalZotvTAafI1uQxG4n53nmSza6yFw12Xxr-Vuysulk"
-USER_CF = "BNCTMS05E20F205K"
+TOKEN = "TOKEN"
+USER_CF = "USER_CF"
 ID_CLIENTE = "2"
 BASE_URL = "https://prenotabiblio.sba.unimi.it/portalePlanningAPI/api"
 
@@ -24,14 +24,14 @@ headers = {
 
 # Cookie di sessione (aggiornati)
 COOKIES = {
-    "PHPSESSID": "53hd0436mjv7f6r83b7vdht811",
-    "CASTGC": "TGT-66670-x2n56dfrc5TrCWWRfxeuRJY1GBlOD62CRNpsLJuhnyMJzJbJvF-prod-02",
+    "PHPSESSID": "TOKEN",
+    "CASTGC": "TOKEN",
     "user": TOKEN,
-    "arielauth": "xSZnweNF0ukE+e2OJMiaPFcqjoLhvDMBQFloETapQ2pSYGMnqL9gnRD9Rl9hfb+fHC0h4CDdUW01EibGZXUEWWu+0o4FQUmhPNIrtvrf+Jw=",
-    "_ga": "GA1.1.53408425.1769547235",
-    "_ga_1C5ZYE8TEG": "GS2.1.s1769547236$o1$g1$t1769547753$j53$l0$h0",
-    "_ga_TC119CTN95": "GS2.1.s1769547235$o1$g1$t1769547772$j45$l0$h0",
-    "OptanonConsent": "isGpcEnabled=0&datestamp=Fri+Jan+30+2026+11:47:20+GMT+0100+(Central+European+Standard+Time)&version=202503.2.0&browserGpcFlag=1&isIABGlobal=false&hosts=&consentId=d4dda79b-9161-4cc6-834c-d8dc12628374&interactionCount=1&isAnonUser=1&landingPath=https://sba.unimi.it/it/servizi/prenotazione-posti-biblioteca&groups=C0002:0,C0001:1,C0003:0",
+    "arielauth": "TOKEN",
+    "_ga": "TOKEN",
+    "_ga_1C5ZYE8TEG": "TOKEN",
+    "_ga_TC119CTN95": "TOKEN",
+    "OptanonConsent": "TOKEN",
     "locale": ""
 }
 
@@ -162,13 +162,9 @@ def get_user_data_from_token(token):
         # Fix email if missing @
         email = payload.get("email", "")
         if email and "@" not in email:
-            # Il token ha "tommasogiorgio.bianco studenti.unimi.it"
-            # Deve diventare "tommasogiorgio.bianco@studenti.unimi.it"
             email = email.replace(" studenti.", "@studenti.")
         
         # Costruiamo "cognome_nome" come nel payload funzionante
-        # Dal token: "name": "TOMMASO GIORGIO", "surname": "BIANCO"
-        # Richiesto: "Bianco Tommaso giorgio"
         nome = payload.get("name", "").title()
         cognome = payload.get("surname", "").title()
         
@@ -209,8 +205,8 @@ def prenota_slot(data_dt, slot_str):
         # Fallback manuale se il token non va
         user_data = {
             "codice_fiscale": USER_CF,
-            "cognome_nome": "Bianco Tommaso giorgio",
-            "email": "tommasogiorgio.bianco@studenti.unimi.it"
+            "cognome_nome": "USER_COGNOME_NOME",
+            "email": "USER_EMAIL"
         }
 
     payload = {
@@ -224,7 +220,7 @@ def prenota_slot(data_dt, slot_str):
         "public_primary": USER_CF,
         "utente": {
             "codice_fiscale": USER_CF,
-            "cognome_nome": "Bianco Tommaso giorgio",
+            "cognome_nome": "USER_COGNOME_NOME",
         "utente": user_data,
         "servizio": {}, 
         "backoffice": {},
