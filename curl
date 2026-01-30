@@ -1,0 +1,25 @@
+curl 'https://prenotabiblio.sba.unimi.it/portalePlanningAPI/api/reservations/last/2' \
+  --compressed \
+  -X POST \
+  -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0' \
+  -H 'Accept: application/json, text/plain, */*' \
+  -H 'Accept-Language: en-US,en;q=0.5' \
+  -H 'Accept-Encoding: gzip, deflate, br, zstd' \
+  -H 'X-APP-LOCALE: it' \
+  -H 'X-CLIENTE: 2' \
+  -H 'Content-Type: application/json;charset=utf-8' \
+  -H 'Origin: https://prenotabiblio.sba.unimi.it' \
+  -H 'Sec-GPC: 1' \
+  -H 'Connection: keep-alive' \
+  -H 'Referer: https://prenotabiblio.sba.unimi.it/portalePlanning/biblio' \
+  -H 'Cookie: _ga_TC119CTN95=GS2.1.s1768485169$o23$g1$t1768485321$j36$l0$h0; _ga=GA1.1.502874582.1764591643; _ga_1C5ZYE8TEG=GS2.1.s1768403445$o11$g1$t1768403451$j54$l0$h0; _ga_LRZZRZDCJR=GS2.1.s1768470851$o3$g0$t1768470851$j60$l0$h0; _ga_QZNB8KD4YZ=GS2.1.s1765891974$o1$g1$t1765892020$j14$l0$h0; OptanonConsent=isGpcEnabled=0&datestamp=Thu+Jan+29+2026+09%3A04%3A16+GMT%2B0100+(Central+European+Standard+Time)&version=202503.2.0&browserGpcFlag=1&isIABGlobal=false&hosts=&consentId=faa0d2af-5b72-46de-bc74-c436d07f05ee&interactionCount=1&isAnonUser=1&landingPath=https%3A%2F%2Fsba.unimi.it%2Fit%2Fservizi%2Fprenotazione-posti-biblioteca&groups=C0002%3A0%2CC0001%3A1%2CC0003%3A0; arielauth=raCQpUo3q+0AdMp+iLc81KNKj2+S6i1kYNRP4JOCtrEI/EVLIwE16TKcueEFLEZ+dtecBbx36HgtRl4YezwoWSQNZFXx+zhB2m9f9oSO1t4=; locale=; PHPSESSID=ocereuqgu1gl4dcbrb6sq3662q; CASTGC=TGT-24734-yLdFnwAEiK3SpN2DDJfkXLGmcyikIqulsXYMYqZnKgSrmjBXwU-prod-02; user=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJtYXRyaWNvbGEiOiI0ODUzOEEiLCJuYW1lIjoiVE9NTUFTTyBHSU9SR0lPIiwic3VybmFtZSI6IkJJQU5DTyIsImNvZ25vbWVfbm9tZSI6IkJpYW5jbyBUb21tYXNvIGdpb3JnaW8iLCJjb2RpY2VfZmlzY2FsZSI6IkJOQ1RNUzA1RTIwRjIwNUsiLCJlbWFpbCI6InRvbW1hc29naW9yZ2lvLmJpYW5jb0BzdHVkZW50aS51bmltaS5pdCIsInBob25lIjpudWxsLCJwcm92aWRlciI6IkNBUyIsInVzZXJfdHlwZSI6IlMifQ.SalZotvTAafI1uQxG4n53nmSza6yFw12Xxr-Vuysulk' \
+  -H 'Sec-Fetch-Dest: empty' \
+  -H 'Sec-Fetch-Mode: cors' \
+  -H 'Sec-Fetch-Site: same-origin' \
+  -H 'Pragma: no-cache' \
+  -H 'Cache-Control: no-cache' \
+  -H 'TE: trailers' \
+  --data-raw '{"user":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJtYXRyaWNvbGEiOiI0ODUzOEEiLCJuYW1lIjoiVE9NTUFTTyBHSU9SR0lPIiwic3VybmFtZSI6IkJJQU5DTyIsImNvZ25vbWVfbm9tZSI6IkJpYW5jbyBUb21tYXNvIGdpb3JnaW8iLCJjb2RpY2VfZmlzY2FsZSI6IkJOQ1RNUzA1RTIwRjIwNUsiLCJlbWFpbCI6InRvbW1hc29naW9yZ2lvLmJpYW5jb0BzdHVkZW50aS51bmltaS5pdCIsInBob25lIjpudWxsLCJwcm92aWRlciI6IkNBUyIsInVzZXJfdHlwZSI6IlMifQ.SalZotvTAafI1uQxG4n53nmSza6yFw12Xxr-Vuysulk"}'
+
+
+  response: {"entry":{"day_time":"2026-01-29","start_time":1769673600,"end_time":1769706000,"servizio":"BICF- 1\u00b0 Piano, Last Minute\/1\u00b0 floor, last minute","servizio_id":50,"from_time":"09:00:00","risorsa":{"resource_code":"BICF_P1_LM_040","resource_name":"Posto P1 LM 040","area":{"address":"","area_code":"Biblioteca_BICF","area_name":"Biblioteca BICF","id":25,"area_image":"https:\/\/www.repstatic.it\/content\/nazionale\/img\/2022\/01\/20\/095850762-17ca3e59-a31d-4423-8c3c-66df71ce0977.jpg?webp"}}},"repeat_id":4111484,"public_fields":{"codice_fiscale":"BNCTMS05E20F205K","cognome_nome":"Tommaso Bianco","email":"tommasogiorgio.bianco@studenti.unimi.it"},"public_primary":"BNCTMS05E20F205K","email":"tommasogiorgio.bianco@studenti.unimi.it","user_name":"Tommaso Bianco","codice":"9285AD","stato":"CONFERMATA"}
